@@ -11,7 +11,7 @@ Rolünü kendin seç. İki kişi aynı rolü seçmesin. Seçince Samet'e söyle.
 |---|---|
 | 1 Debugger | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` (depoda hazır) |
 | 2 Backend | `src/sofra/servis/` (hepsi), `src/sofra/ui/Main.java`, `test/sofra/DolapTestleri.java`, `SiparisDolapTestleri.java`, `KayitTestleri.java`, `DolapSepetTestleri.java`, `FiyatKaynagiTestleri.java` |
-| 3 Frontend | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java` |
+| 3 Frontend | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java`, `test/sofra/KullanimTestleri.java` |
 
 ## Hazırlık (bir kez)
 1. Git kurulu olsun. Kontrol: `git --version`. Yoksa `https://git-scm.com/download/win` adresinden kur.
@@ -30,7 +30,7 @@ Rolünü kendin seç. İki kişi aynı rolü seçmesin. Seçince Samet'e söyle.
 6. Kontrol: `git status`. Yalnız kendi payındaki dosyalar listelenmeli. Başka dosya görürsen dur, Samet'e yaz.
 7. Dosyaları ekle:
    - Kişi 2: `git add src/sofra/servis src/sofra/ui/Main.java test/sofra`
-   - Kişi 3: `git add src/sofra/ui test/sofra/Ekran.java`
+   - Kişi 3: `git add src/sofra/ui test/sofra/Ekran.java test/sofra/KullanimTestleri.java`
 8. Commit at: `git commit -m "Kisi N: payim"` (N yerine kendi numaran).
 9. Çatalına gönder: `git push origin main`
 10. Tarayıcıda çatalının sayfasını aç. **Contribute** düğmesine, sonra **Open pull request** düğmesine bas. Hedef: `alsupaii/sofra-java`, dal `main`. Başlık: `Kisi N: payim`. **Create pull request** de.

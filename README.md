@@ -7,7 +7,7 @@ Fikir: Saglikli yemek tarifini sec, malzemesini marketten siparis et (ilk amac: 
 
 ## Kod nerede
 
-Kodun tamami `src/sofra/` icinde: 31 Java dosyasi, yaklasik 4.100 satir. Diger klasorler kod degildir.
+Kodun tamami `src/sofra/` icinde: 31 Java dosyasi, yaklasik 4.180 satir. Diger klasorler kod degildir.
 
 | Klasor | Ne var |
 |---|---|
@@ -15,7 +15,7 @@ Kodun tamami `src/sofra/` icinde: 31 Java dosyasi, yaklasik 4.100 satir. Diger k
 | `src/sofra/servis/` | Dolap, AlisverisListesi, Siparis, SiparisDeposu, TarifDeposu, DosyaIslemleri |
 | `src/sofra/hata/` | GecersizGirdiException, Dogrulama |
 | `src/sofra/ui/` | Pencere, SepetPaneli, DolapPaneli, Tema ve diyaloglar |
-| `test/sofra/` | Testler (6 test sinifi: 53 + 11 + 26 + 21 + 20 + 18 test) ve ekran goruntusu uretici |
+| `test/sofra/` | Testler (7 test sinifi: 53 + 11 + 26 + 21 + 20 + 18 + 16 test) ve ekran goruntusu uretici |
 | `veri/` | tarifler, dolap, siparisler (`veri/yedek/` = eski kopyalar) |
 | `resim/` | 88 tarif cizimi |
 | `tools/` | Python betikleri: fiyat cekme, cizim uretme (Java kodu degil) |
@@ -28,7 +28,7 @@ Programi acan dosyalar: `ui/PencereMain.java` (pencere), `ui/Main.java` (konsol)
 1. `derle.bat` calistir. Cikti `Derleme tamam.` olmali. Uyari cikmaz (`-Xlint:all`).
 2. `calistir.bat` calistir: Swing penceresi acilir (siyah konsol cikmaz).
    `calistir-konsol.bat` calistir: eski konsol menusu acilir.
-3. `test.bat` calistir. Cikti `Toplam: 53  Basarisiz: 0`, sonra `11 test, 0 hata`, `26 test, 0 hata`, `21 test, 0 hata`, `20 test, 0 hata`, `18 test, 0 hata` olmali.
+3. `test.bat` calistir. Cikti `Toplam: 53  Basarisiz: 0`, sonra `11 test, 0 hata`, `26 test, 0 hata`, `21 test, 0 hata`, `20 test, 0 hata`, `18 test, 0 hata`, `16 test, 0 hata` olmali.
 4. Ekran goruntuleri (`docs\ekran-*.png`): `java -Dfile.encoding=UTF-8 -cp out sofra.Ekran` (pencere acmadan PNG cizer).
 
 Konsolda Turkce harf bozuksa: `chcp 65001` yaz. `calistir.bat` bunu kendisi yapar.
@@ -55,6 +55,7 @@ Dolap durumu: `SON KULLANMA GECTI` (kalan gun < 0), `BUGUN BITIYOR` (0), `YAKIND
 - **Puan ver**: tarif kartinda 1-5 dugmesi, ortalama yaninda gorunur. Puanlar `veri/puanlar.txt` dosyasina yazilir (ilk puandan sonra dosya olusur), program kapaninca kaybolmaz.
 - **Yeni yemek ekle**: ad, tur (AnaYemek/Corba/Tatli), kategori, porsiyon, "Malzeme ekle" ile istedigin kadar malzeme satiri. Hatali girdi (`;`, bos ad, sayi olmayan deger) kirmizi etikette gorunur. Kayit `veri/kullanici_tarifleri.txt` dosyasina yazilir, liste yenilenir, yeni yemek secilir.
 - **Dolabim sekmesi**: `veri/dolap.txt` tablosu. Durum hucresi renkli: kirmizi = suresi gecti, turuncu = 0-3 gun, yesil = taze. Urun ekle, secileni sil, dosyaya kaydet.
+- **Kullanim kolayligi**: "Temizle" doluysa `Sepette N kalem var. Temizlensin mi?` diye sorar. Sepet ve Dolabim bosken tablonun yaninda bos durum yazisi gorunur. Kisi sayisi tarif basina hatirlanir (yalniz o oturumda, dosyaya yazilmaz).
 - **Elimdekiyle ne pisirebilirim**: butun malzemesi dolapta olan tarifler. Tarihi en yakin urunu kullanan tarif basta ve "Once bunu pisir" etiketli.
 
 ## Sinif agaci

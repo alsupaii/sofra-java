@@ -42,7 +42,7 @@ Kural: Hoca dosya saymaz, **izlence çıktılarını** sorar. Her çıktı için
 3. "Her yemek kendi `tur()` metodunu yazar. Liste `Yemek` tipinde, davranış alt sınıftan gelir." (çok biçimlilik)
 4. "Hatalı giriş `GecersizGirdiException` fırlatır. Dosya işlemi `finally` ile kapanır."
 5. "Alışveriş listesi `HashMap` ile aynı malzemeyi toplar."
-6. "6 test sınıfı var: 53 + 11 + 26 + 21 + 20 + 18 test, hepsi geçiyor." (`test.bat` çalıştır.)
+6. "7 test sınıfı var: 53 + 11 + 26 + 21 + 20 + 18 + 16 test, hepsi geçiyor." (`test.bat` çalıştır.)
 
 ## Hocanın sorabileceği 6 soru (cevabı kendi cümlenle yaz)
 
