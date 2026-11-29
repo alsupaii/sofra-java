@@ -8,7 +8,7 @@ Ayırma ölçütü: **anlatım zorluğu**. Satır sayısı ölçüt değildir. H
 | 2 Backend | `servis`, konsol `Main`, servis testleri | mutfak | A1, A2, A4, A5, A6, A7, A9, A10, A14 (`Dolap` tarafı) |
 | 3 Frontend | `ui` (Swing), demo | salon | A3 (`TarifKartiPaneli.porsiyonDegisti`), A8 (`SepetPaneli`), A13 (`Pencere`) |
 
-Roller henüz seçilmedi. Herkes bir rol seçer, iki kişi aynı rolü almaz. Hangi dosyanın hangi rolde olduğu ve nasıl gönderileceği: `docs/KATILIM.md`.
+Her rolün anlatım dosyası `docs/roller/` klasöründe (`rol-1-debugger.md`, `rol-2-backend.md`, `rol-3-frontend.md`). Roller henüz seçilmedi. Herkes bir rol seçer, iki kişi aynı rolü almaz. Hangi dosyanın hangi rolde olduğu ve nasıl gönderileceği: `docs/KATILIM.md`.
 
 ## Savunma konuları
 
