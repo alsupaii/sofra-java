@@ -6,16 +6,16 @@ Yöntem: depoyu **çatallarsın (fork)**, payını kendi çatalına yüklersin, 
 
 ## Paylar
 
-| Kişi | Kim | Gönderdiği dosyalar |
+| Rol | Kim | Gönderdiği dosyalar |
 |---|---|---|
-| 1 | Samet | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` (depoda hazır) |
-| 2 | mustafacanBABA | `src/sofra/servis/` (hepsi), `src/sofra/ui/Main.java`, `test/sofra/DolapTestleri.java`, `SiparisDolapTestleri.java`, `KayitTestleri.java`, `DolapSepetTestleri.java`, `FiyatKaynagiTestleri.java` |
-| 3 | omrtrgl | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java` |
+| 1 Debugger | Samet | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` (depoda hazır) |
+| 2 Backend | mustafacanBABA | `src/sofra/servis/` (hepsi), `src/sofra/ui/Main.java`, `test/sofra/DolapTestleri.java`, `SiparisDolapTestleri.java`, `KayitTestleri.java`, `DolapSepetTestleri.java`, `FiyatKaynagiTestleri.java` |
+| 3 Frontend | omrtrgl | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java` |
 
 ## Hazırlık (bir kez)
 1. Git kurulu olsun. Kontrol: `git --version`. Yoksa `https://git-scm.com/download/win` adresinden kur.
 2. GitHub'dan gelen davet e-postasındaki **Accept invitation** düğmesine bas. E-posta gelmediyse `https://github.com/alsupaii/sofra-java/invitations` adresini aç.
-3. Samet sana `kisi-2.zip` ya da `kisi-3.zip` dosyasını verir. Yalnız kendi zip'ini kullan.
+3. Samet sana `kisi-2-backend.zip` ya da `kisi-3-frontend.zip` dosyasını verir. Yalnız kendi zip'ini kullan.
 
 ## Adımlar
 1. `https://github.com/alsupaii/sofra-java` sayfasını aç. Sağ üstteki **Fork** düğmesine bas, **Create fork** de. Çatalın `https://github.com/SENIN-ADIN/sofra-java` adresinde açılır.
