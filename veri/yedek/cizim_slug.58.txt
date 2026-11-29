@@ -1,0 +1,58 @@
+Etli kuru fasulye;etli-kuru-fasulye
+Etsiz kuru fasulye;etsiz-kuru-fasulye
+Mercimek çorbası;mercimek-corbasi
+Menemen;menemen
+Şehriyeli pirinç pilavı;sehriyeli-pirinc-pilavi
+Tavuk sote;tavuk-sote
+Fırın sütlaç;firin-sutlac
+Zencefilli soya soslu tavuk;zencefilli-soya-soslu-tavuk
+Kavurmalı pizza;kavurmali-pizza
+Sucuklu pizza;sucuklu-pizza
+Tavuklu pizza;tavuklu-pizza
+Sebzeli pizza;sebzeli-pizza
+Ramen;ramen
+Bulgurlu tavuk;bulgurlu-tavuk
+Protein dolu puding;protein-dolu-puding
+Fit nugget;fit-nugget
+Sucuklu yumurta;sucuklu-yumurta
+Arnavut ciğeri;arnavut-cigeri
+Fırında ciğer sote;ciger-sote
+Kavurmalı yumurta;kavurmali-yumurta
+Sucuklu makarna;sucuklu-makarna
+Sucuklu pide;sucuklu-pide
+Pastırmalı kuru fasulye;pastirmali-kuru-fasulye
+Tavuk şiş;tavuk-sis
+Fırında patatesli tavuk;firinda-patatesli-tavuk
+Tavuklu pilav;tavuklu-pilav
+Tavuklu makarna;tavuklu-makarna
+Tavuklu nohut salatası;tavuklu-nohut-salatasi
+Ton balıklı makarna;ton-balikli-makarna
+Fırında somon;firinda-somon
+Hamsi tava;hamsi-tava
+Çipura buğulama;cipura-bugulama
+Fırında levrek;firinda-levrek
+Karides güveç;karides-guvec
+Karides tava;karides-tava
+Mezgit tava;mezgit-tava
+Fırında mezgit;firinda-mezgit
+Fırında uskumru;firinda-uskumru
+Yulaflı omlet;yulafli-omlet
+Fit pankek;fit-pankek
+Ispanaklı omlet;ispanakli-omlet
+İrmik helvası;irmik-helvasi
+Revani;revani
+Islak kek;islak-kek
+Muhallebi;muhallebi
+Brownie;brownie
+Un helvası;un-helvasi
+Elmalı kurabiye;elmali-kurabiye
+Vegan brownie;vegan-brownie
+Humus;humus
+Zeytinyağlı taze fasulye;zeytinyagli-taze-fasulye
+İmam bayıldı;imam-bayildi
+Ispanak yemeği;ispanak-yemegi
+Patates yemeği;patates-yemegi
+Yeşil mercimek yemeği;yesil-mercimek-yemegi
+Etsiz nohut yemeği;etsiz-nohut-yemegi
+Mercimek köftesi;mercimek-koftesi
+Kısır;kisir

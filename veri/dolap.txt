@@ -1,0 +1,21 @@
+Sucuk;200.0;g;28.11.2026
+Yumurta;6.0;adet;30.11.2026
+Domates;3.0;adet;27.11.2026
+Tereyağı;125.0;g;20.12.2026
+Tuz;1.0;kg;01.06.2028
+Süt;1.0;litre;25.11.2026
+Tavuk göğsü;700.0;g;06.12.2026
+Kültür mantarı;200.0;g;06.12.2026
+Sarımsak;3.0;diş;06.12.2026
+Soğan;1.0;adet orta boy;06.12.2026
+Kapya biber;100.0;g;06.12.2026
+Sivri biber;100.0;g;06.12.2026
+Domates;250.0;g;06.12.2026
+Domates salçası;1.0;yemek kaşığı;06.12.2026
+Biber salçası;1.0;yemek kaşığı;06.12.2026
+Zeytinyağı;2.0;yemek kaşığı;06.12.2026
+Toz kırmızı biber;1.0;tatlı kaşığı;06.12.2026
+Tuz;1.0;tatlı kaşığı;06.12.2026
+Kekik;1.0;tatlı kaşığı;06.12.2026
+Karabiber;0.5;tatlı kaşığı;06.12.2026
+Su;50.0;ml;06.12.2026

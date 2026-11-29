@@ -1,0 +1,30 @@
+Corba;Ezogelin çorbası;çorba;ezogelin-corbasi
+Corba;Domates çorbası;çorba;domates-corbasi
+Corba;Tarhana çorbası;çorba;tarhana-corbasi
+Corba;Yayla çorbası;çorba;yayla-corbasi
+Corba;Düğün çorbası;çorba;dugun-corbasi
+Corba;Brokoli çorbası;çorba;brokoli-corbasi
+AnaYemek;Karnıyarık;etli;karniyarik
+AnaYemek;Mantı;etli;manti
+AnaYemek;İzmir köfte;etli;izmir-kofte
+AnaYemek;Tas kebabı;etli;tas-kebabi
+AnaYemek;Lahmacun;etli;lahmacun
+AnaYemek;Kabak mücver;vegan;kabak-mucver
+AnaYemek;Bamya yemeği;vegan;bamya-yemegi
+AnaYemek;Biber dolması;etli;biber-dolmasi
+AnaYemek;Etli nohut;etli;etli-nohut
+AnaYemek;Kıymalı makarna;etli;kiymali-makarna
+AnaYemek;Fırında tavuk but;tavuklu;firinda-tavuk-but
+AnaYemek;Etli güveç;etli;etli-guvec
+AnaYemek;Su böreği;genel;su-boregi
+AnaYemek;Köfte patates;etli;kofte-patates
+AnaYemek;Lazanya;etli;lazanya
+AnaYemek;Bulgur pilavı;vegan;bulgur-pilavi
+Tatli;Kazandibi;tatlı;kazandibi
+Tatli;Aşure;tatlı;asure
+Tatli;Baklava;tatlı;baklava
+Tatli;Tulumba;tatlı;tulumba
+Tatli;Profiterol;tatlı;profiterol
+Tatli;Cheesecake;tatlı;cheesecake
+Tatli;Kabak tatlısı;tatlı;kabak-tatlisi
+Tatli;Trileçe;tatlı;trilece

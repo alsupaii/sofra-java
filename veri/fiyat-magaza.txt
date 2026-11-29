@@ -1,0 +1,69 @@
+Aşurelik buğday;carrefour;Carrefour Aşurelik Buğday 1 Kg;1 KG;36.95;2026-11-28
+Bamya;bim;Mutfağım Dondurulmuş Bamya 450 Gr;450 GR;99.0;2026-11-28
+Beyaz peynir;bim;Aknaz Az Yağlı Beyaz Peynir 1 Kg;1 KG;199.0;2026-11-28
+Bezelye;migros;Tamek Bezelye Cam 670 Gr;670 GR;64.95;2026-11-28
+Biber;hakmar;Sivri Biber 1 Kg;1 KG;79.95;2026-11-28
+Biber salçası;bim;Yurdum Tatlı Biber Salçası 650 Gr;650 GR;80.0;2026-11-28
+Bitter çikolata;sok;Karmen Bitter Çikolata 80 Gr;80 GR;54.0;2026-11-28
+Brokoli;hakmar;Brokoli 1 Kg;1 KG;89.95;2026-11-28
+Bulgur;carrefour;Carrefour Pilavlık Bulgur 2.5 Kg;2.5 KG;75.0;2026-11-28
+Buğday nişastası;hakmar;Öykü Buğday Nişastası 500 Gr;500 GR;44.5;2026-11-28
+Ceviz;bim;Keyifçe Kabuklu Ceviz 1 Kg;1 KG;179.0;2026-11-28
+Ceviz içi;bim;Keyifçe Kabuklu Ceviz 1 Kg;1 KG;179.0;2026-11-28
+Dana eti;tarim_kredi;Donuk Dana Kuşbaşı 400 Gr;400 GR;260.0;2026-11-28
+Dana kuşbaşı;tarim_kredi;Donuk Dana Kuşbaşı 400 Gr;400 GR;260.0;2026-11-28
+Dana kıyma;tarim_kredi;Donuk Dana Kıyma 400 Gr;400 GR;220.0;2026-11-28
+Dereotu;hakmar;Dereotu 1 Adet;1 ADET;19.95;2026-11-28
+Dolmalık biber;a101;Dolmalık Biber Paket 300 Gr;300 GR;39.5;2026-11-28
+Domates;tarim_kredi;Domates 1 Kg;1 KG;62.9;2026-11-28
+Domates püresi;bim;Tukaş Domates Püresi 700 Gr;700 GR;41.5;2026-11-28
+Elma;bim;Ekonomik Elma 1 Kg;1 KG;35.0;2026-11-28
+Eritilmiş tereyağı;sok;Mis Tereyağı 1 Kg;1 KG;469.0;2026-11-28
+Fileli Antep fıstığı;bim;Simbat Antep Fıstığı 150 Gr;150 GR;179.0;2026-11-28
+Fındık;sok;Amigo Dalından Çiğ Fındık 150 Gr;150 GR;125.0;2026-11-28
+Galeta unu;tarim_kredi;Tarım Kredi Galeta Unu 250 Gr;250 GR;23.45;2026-11-28
+Havuç;hakmar;Havuç 1 Kg;1 KG;29.95;2026-11-28
+Krem şanti;migros;Migros Sade Krem Şanti 150 Gr;150 GR;33.45;2026-11-28
+Krema;bim;İçim %18 Yağlı Krema 200 Ml;200 ML;54.5;2026-11-28
+Kuru incir;migros;Kırdağ Aydın Kuru İncir 200 Gr;200 GR;99.9;2026-11-28
+Kuru kayısı;tarim_kredi;Tarım Kredi Kuru Kayısı 200 Gr;200 GR;125.0;2026-11-28
+Kuru üzüm;bim;Simbat Kuru Üzüm 500 Gr;500 GR;89.0;2026-11-28
+Kuzu gerdan eti;hakmar;Haket Kuzu Gerdan 1 Kg;1 KG;799.0;2026-11-28
+Kırmızı biber;a101;Kırmızı Biber Paket 300 Gr;300 GR;45.9;2026-11-28
+Kırmızı kapya biber;bim;Kapya Biber 1 Kg;1 KG;109.0;2026-11-28
+Kırmızı mercimek;bim;Saban Kırmızı Mercimek 1 Kg;1 KG;44.5;2026-11-28
+Kırık pirinç;migros;Migros Kırık Pirinç 1 Kg;1 KG;26.5;2026-11-28
+Kıyma;tarim_kredi;Donuk Dana Kıyma 400 Gr;400 GR;220.0;2026-11-28
+Labne peyniri;tarim_kredi;Sütaş Sürülebilir Labne Peyniri 400 Gr;400 GR;109.0;2026-11-28
+Lazanya yaprağı;a101;Pastavilla Lazanya Makarna 500 Gr;500 GR;117.5;2026-11-28
+Limon suyu;bim;Yeni Kavaklıdere %100 Limon Suyu 750 Ml;750 ML;54.5;2026-11-28
+Margarin;bim;Sole Paket Margarin 250 Gr;250 GR;24.0;2026-11-28
+Maydanoz;hakmar;Maydanoz 1 Adet;1 ADET;14.95;2026-11-28
+Mısır nişastası;migros;Migros Mısır Nişastası 250 Gr;250 GR;18.45;2026-11-28
+Nişasta;migros;Migros Mısır Nişastası 250 Gr;250 GR;18.45;2026-11-28
+Patates;tarim_kredi;Patates 1 Kg;1 KG;25.9;2026-11-28
+Patlıcan;hakmar;Patlıcan 1 Kg;1 KG;79.95;2026-11-28
+Pilavlık bulgur;carrefour;Carrefour Pilavlık Bulgur 2.5 Kg;2.5 KG;75.0;2026-11-28
+Pirinç;hakmar;Yurda Pilavlık Pirinç 1 Kg;1 KG;57.5;2026-11-28
+Pirinç unu;sok;Piyale Pirinç Unu 250 Gr;250 GR;23.5;2026-11-28
+Pudra şekeri;migros;Migros Pudra Şekeri 250 Gr;250 GR;24.45;2026-11-28
+Salça;tarim_kredi;Tarım Kredi Anadolu Domates Salçası 830 Gr;830 GR;49.9;2026-11-28
+Sarımsaklı yoğurt;bim;Dost %0.6 Az Yağlı Yoğurt 3 Kg;3 KG;129.0;2026-11-28
+Sirke;carrefour;Carrefour Beyaz Sirke 1 Lt;1 LT;20.95;2026-11-28
+Sivri biber;hakmar;Sivri Biber 1 Kg;1 KG;79.95;2026-11-28
+Soğan;tarim_kredi;Kuru Soğan Dökme 1 Kg;1 KG;26.9;2026-11-28
+Spagetti;a101;Bendo Spagetti Makarna 500 Gr;500 GR;19.75;2026-11-28
+Süzme yoğurt;tarim_kredi;Tarım Kredi Süzme Yoğurt 900 Gr;900 GR;139.0;2026-11-28
+Sıvı yağ;tarim_kredi;Orkide Ayçiçek Yağı Pet 5 Lt;5 LT;419.0;2026-11-28
+Tahin;bim;Metin Bidon Tahin 1 Kg;1 KG;159.0;2026-11-28
+Tam buğday unu;sok;Piyale Tam Buğday Unu 2 Kg;2 KG;72.0;2026-11-28
+Tavuk but;hakmar;Şenpiliç Lezita Kemiksiz Tavuk But 1 Kg;1 KG;139.0;2026-11-28
+Toz tarhana;hakmar;Elmas Hanım Süzme Yoğurtlu Tarhana 400 Gr;400 GR;69.5;2026-11-28
+Toz şeker;bim;Şafak Toz Şeker 5 Kg;5 KG;219.0;2026-11-28
+Un;bim;Özde Buğday Unu 5 Kg;5 KG;105.0;2026-11-28
+Yağlı dana kıyma;tarim_kredi;Donuk Dana Kıyma 400 Gr;400 GR;220.0;2026-11-28
+Yeşil biber;hakmar;Sivri Biber 1 Kg;1 KG;79.95;2026-11-28
+Yulaflı bisküvi;migros;Torku Tam Yulaflı Bisküvi 375 Gr;375 GR;54.9;2026-11-28
+Yumurta sarısı;tarim_kredi;Keskinoğlu Yumurta M Boy 30 Adet;30 ADET;145.0;2026-11-28
+Zeytinyağı;bim;Orkide Riviera Zeytinyağı Pet 1 Lt;1 LT;199.0;2026-11-28
+İnek sütü;bim;Dost %0.5 Yağlı Süt 1 Lt;1 LT;32.5;2026-11-28
