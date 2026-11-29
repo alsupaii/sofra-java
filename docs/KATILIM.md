@@ -1,6 +1,6 @@
 # Katılım rehberi: depoyu çatalla, kendi payını gönder
 
-Ana depo: `https://github.com/alsupaii/sofra-java` (özel). Samet ortak dosyaları ve Kişi 1 payını koydu.
+Ana depo: `https://github.com/alsupaii/sofra-java` (özel). Samet ortak dosyaları koydu. Her rol kendi payını gönderir.
 Kural: **yalnız kendi payındaki dosyaları gönder.** Ortak dosyaları (README, `.bat`, `veri/`, `resim/`, `docs/`, `tools/`) yalnız Samet değiştirir. Değişiklik gerekirse Samet'e söyle.
 Yöntem: depoyu **çatallarsın (fork)**, payını kendi çatalına yüklersin, sonra Samet'e **Pull Request** açarsın. Samet birleştirir.
 
@@ -9,14 +9,14 @@ Rolünü kendin seç. İki kişi aynı rolü seçmesin. Seçince Samet'e söyle.
 
 | Rol | Gönderdiği dosyalar |
 |---|---|
-| 1 Debugger | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` (depoda hazır) |
+| 1 Debugger | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` |
 | 2 Backend | `src/sofra/servis/` (hepsi), `src/sofra/ui/Main.java`, `test/sofra/DolapTestleri.java`, `SiparisDolapTestleri.java`, `KayitTestleri.java`, `DolapSepetTestleri.java`, `FiyatKaynagiTestleri.java` |
 | 3 Frontend | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java`, `test/sofra/KullanimTestleri.java` |
 
 ## Hazırlık (bir kez)
 1. Git kurulu olsun. Kontrol: `git --version`. Yoksa `https://git-scm.com/download/win` adresinden kur.
 2. GitHub'dan gelen davet e-postasındaki **Accept invitation** düğmesine bas. E-posta gelmediyse `https://github.com/alsupaii/sofra-java/invitations` adresini aç.
-3. Samet sana `kisi-2-backend.zip` ya da `kisi-3-frontend.zip` dosyasını verir. Yalnız kendi zip'ini kullan.
+3. Samet sana `kisi-1-debugger.zip`, `kisi-2-backend.zip` ya da `kisi-3-frontend.zip` dosyasını verir. Yalnız kendi zip'ini kullan.
 
 ## Adımlar
 1. `https://github.com/alsupaii/sofra-java` sayfasını aç. Sağ üstteki **Fork** düğmesine bas, **Create fork** de. Çatalın `https://github.com/SENIN-ADIN/sofra-java` adresinde açılır.
@@ -29,6 +29,7 @@ Rolünü kendin seç. İki kişi aynı rolü seçmesin. Seçince Samet'e söyle.
 5. Zip dosyasını `sofra-java` klasörüne aç. "Dosyaları değiştir" sorusuna **Evet** de.
 6. Kontrol: `git status`. Yalnız kendi payındaki dosyalar listelenmeli. Başka dosya görürsen dur, Samet'e yaz.
 7. Dosyaları ekle:
+   - Kişi 1: `git add src/sofra/model src/sofra/hata test/sofra/Testler.java`
    - Kişi 2: `git add src/sofra/servis src/sofra/ui/Main.java test/sofra`
    - Kişi 3: `git add src/sofra/ui test/sofra/Ekran.java test/sofra/KullanimTestleri.java`
 8. Commit at: `git commit -m "Kisi N: payim"` (N yerine kendi numaran).
