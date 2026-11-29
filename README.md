@@ -136,7 +136,7 @@ Dosya bicimi: her satir `;` ile ayrilir. `;` iceren ad kabul edilmez.
 
 Bozuk satir atlanir. Sayisi ekrana yazilir.
 
-## Bilinen sinirlar
+## Bilinen Sınırlar
 
 - Market verisi 69 satir; kaynagi olmayan malzemede 'Market verisi yok' yazar. Uygulama marketler arasinda fiyat karsilastirmaz ve marka secimi yapmaz, yalniz fiyatin hangi urunden geldigini gosterir.
 - Birim cevirme yok. "2 su bardagi" ile "300 g" ayni malzeme olsa bile ayri satir olur. Ayni ad + ayni birim toplanir.
