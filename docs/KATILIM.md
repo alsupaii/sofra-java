@@ -5,12 +5,13 @@ Kural: **yalnız kendi payındaki dosyaları gönder.** Ortak dosyaları (README
 Yöntem: depoyu **çatallarsın (fork)**, payını kendi çatalına yüklersin, sonra Samet'e **Pull Request** açarsın. Samet birleştirir.
 
 ## Paylar
+Rolünü kendin seç. İki kişi aynı rolü seçmesin. Seçince Samet'e söyle.
 
-| Rol | Kim | Gönderdiği dosyalar |
-|---|---|---|
-| 1 Debugger | Samet | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` (depoda hazır) |
-| 2 Backend | mustafacanBABA | `src/sofra/servis/` (hepsi), `src/sofra/ui/Main.java`, `test/sofra/DolapTestleri.java`, `SiparisDolapTestleri.java`, `KayitTestleri.java`, `DolapSepetTestleri.java`, `FiyatKaynagiTestleri.java` |
-| 3 Frontend | omrtrgl | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java` |
+| Rol | Gönderdiği dosyalar |
+|---|---|
+| 1 Debugger | `src/sofra/model/`, `src/sofra/hata/`, `test/sofra/Testler.java` (depoda hazır) |
+| 2 Backend | `src/sofra/servis/` (hepsi), `src/sofra/ui/Main.java`, `test/sofra/DolapTestleri.java`, `SiparisDolapTestleri.java`, `KayitTestleri.java`, `DolapSepetTestleri.java`, `FiyatKaynagiTestleri.java` |
+| 3 Frontend | `src/sofra/ui/` (`Main.java` hariç hepsi), `test/sofra/Ekran.java` |
 
 ## Hazırlık (bir kez)
 1. Git kurulu olsun. Kontrol: `git --version`. Yoksa `https://git-scm.com/download/win` adresinden kur.

@@ -2,13 +2,13 @@
 
 Ayırma ölçütü: **anlatım zorluğu**. Satır sayısı ölçüt değildir. Her kişi kendi payını savunmada satır satır anlatır.
 
-| Rol | Kim | Pay | Katman | Algoritma |
-|---|---|---|---|---|
-| 1 Debugger | Samet | `model`, `hata`, `Testler` | depo + hata | A11 (doğrulama, istisna), A12 (sınıf ağacı, `tur()`) |
-| 2 Backend | mustafacanBABA | `servis`, konsol `Main`, servis testleri | mutfak | A1, A2, A4, A5, A6, A7, A9, A10, A14 (`Dolap` tarafı) |
-| 3 Frontend | omrtrgl | `ui` (Swing), demo | salon | A3 (`Pencere.porsiyonDegisti`), A8 (`SepetPaneli`), A13 (`Pencere`) |
+| Rol | Pay | Katman | Algoritma |
+|---|---|---|---|
+| 1 Debugger | `model`, `hata`, `Testler` | depo + hata | A11 (doğrulama, istisna), A12 (sınıf ağacı, `tur()`) |
+| 2 Backend | `servis`, konsol `Main`, servis testleri | mutfak | A1, A2, A4, A5, A6, A7, A9, A10, A14 (`Dolap` tarafı) |
+| 3 Frontend | `ui` (Swing), demo | salon | A3 (`Pencere.porsiyonDegisti`), A8 (`SepetPaneli`), A13 (`Pencere`) |
 
-Hangi dosyanın kimde olduğu ve nasıl gönderileceği: `docs/KATILIM.md`.
+Roller henüz seçilmedi. Herkes bir rol seçer, iki kişi aynı rolü almaz. Hangi dosyanın hangi rolde olduğu ve nasıl gönderileceği: `docs/KATILIM.md`.
 
 ## Savunma konuları
 
